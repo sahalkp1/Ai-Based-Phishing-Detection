@@ -155,3 +155,12 @@ Ai-Based-Phishing-Detection/
 ## 📄 License
 
 This project is for educational purposes as part of a mini project submission.
+
+
+## Future Enhancements
+
+- Integration with real-time threat intelligence feeds.
+- Browser extension for real-time phishing detection.
+- Improved machine learning model accuracy.
+- Support for phishing email detection.
+- Enhanced URL analysis and reporting.
