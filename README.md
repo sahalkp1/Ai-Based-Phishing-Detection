@@ -164,3 +164,14 @@ This project is for educational purposes as part of a mini project submission.
 - Improved machine learning model accuracy.
 - Support for phishing email detection.
 - Enhanced URL analysis and reporting.
+
+## Phishing Safety Tips
+
+1. Always verify suspicious URLs before clicking.
+2. Never share your OTP or password.
+3. Check the sender's email address before responding.
+4. Avoid downloading unknown email attachments.
+5. Be cautious of urgent payment requests.
+6. Never enter personal information on untrusted websites.
+
+Stay alert and think before you click!
